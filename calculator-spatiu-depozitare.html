@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator spațiu depozitare – ce boxă îți trebuie? | Depozit Raul</title>
+  <meta name="description" content="Calculează rapid de câți metri pătrați ai nevoie: alege ce vrei să depozitezi și află ce boxă Depozit Raul ți se potrivește.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Fișier generat de build.py. Editează în src/. -->
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Depozit Raul – acasă">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5Z"/><path d="M7 21v-8h10v8M7 16h10"/></svg>
+        </span>
+        <span class="logo__text">Depozit<strong>Raul</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Meniu principal">
+        <a href="index.html" data-nav="acasa">Acasă</a>
+        <a href="despre-noi.html" data-nav="despre">Despre noi</a>
+        <div class="nav__drop">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" data-nav="servicii" aria-current="page">
+            Servicii
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav__menu">
+            <a href="spatii-de-depozitare.html">Spații de depozitare</a>
+            <a href="boxa-4-mp.html" class="nav__sub">Boxa 4 mp</a>
+            <a href="boxa-5-mp.html" class="nav__sub">Boxa 5 mp</a>
+            <a href="boxa-6-mp.html" class="nav__sub">Boxa 6 mp</a>
+            <a href="boxa-8-mp.html" class="nav__sub">Boxa 8 mp</a>
+            <a href="boxa-15-mp.html" class="nav__sub">Boxa 15 mp</a>
+            <a href="depozitare-firme.html">Depozitare pentru firme</a>
+            <a href="depozitare-mobila.html">Depozitare mobilă</a>
+            <a href="depozitare-studenti.html">Depozitare pentru studenți</a>
+            <a href="transport-si-manipulare-marfa.html">Transport și manipulare marfă</a>
+            <a href="calculator-spatiu-depozitare.html">Calculator spațiu depozitare</a>
+          </div>
+        </div>
+        <a href="preturi.html" data-nav="preturi">Prețuri</a>
+        <a href="blog.html" data-nav="blog">Blog</a>
+        <a href="contact.html" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+407XXXXXXXX" class="header__phone">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          +40 7XX XXX XXX
+        </a>
+        <a href="contact.html#oferta" class="btn btn--primary btn--sm">Vizionare gratuită</a>
+        <button class="burger" id="burger" aria-label="Deschide meniul" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Acasă</a> <span>/</span> <span aria-current="page">Calculator spațiu depozitare</span></nav>
+        <h1>Calculator spațiu depozitare</h1>
+        <p class="page-hero__lead">Alege ce vrei să depozitezi și îți spunem ce mărime de boxă ți se potrivește.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container calc">
+        <div class="calc__items" id="calcItems">
+          <!-- data-mp = suprafața ocupată de un obiect (orientativ) -->
+          <div class="calc__item" data-mp="0.1"><span>Cutie medie</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Cutii medii"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="0.5"><span>Bicicletă</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Biciclete"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="0.4"><span>Set anvelope</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Seturi anvelope"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="1.5"><span>Canapea</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Canapele"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="0.6"><span>Fotoliu</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Fotolii"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="2"><span>Pat dublu</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Paturi duble"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="1"><span>Pat de o persoană</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Paturi single"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="1"><span>Dulap</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Dulapuri"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="0.5"><span>Comodă</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Comode"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="1.5"><span>Masă cu scaune</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Mese cu scaune"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="0.8"><span>Birou</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Birouri"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="0.6"><span>Frigider</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Frigidere"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="0.5"><span>Mașină de spălat</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Mașini de spălat"><button type="button" aria-label="Crește">+</button></div></div>
+          <div class="calc__item" data-mp="1.2"><span>Palet de marfă</span><div class="qty"><button type="button" aria-label="Scade">−</button><input type="number" min="0" value="0" aria-label="Paleți"><button type="button" aria-label="Crește">+</button></div></div>
+        </div>
+
+        <aside class="calc__result" aria-live="polite">
+          <span class="eyebrow eyebrow--light">Rezultat</span>
+          <p class="calc__label">Spațiu estimat</p>
+          <p class="calc__total"><span id="calcTotal">0</span> mp</p>
+          <p class="calc__label">Boxa recomandată</p>
+          <p class="calc__box" id="calcBox">Adaugă obiecte din listă</p>
+          <a href="#" class="btn btn--primary btn--block" id="calcLink" hidden>Vezi boxa</a>
+          <button type="button" class="calc__reset" id="calcReset">Resetează</button>
+          <p class="calc__note">Estimarea include 30% spațiu în plus pentru acces și stivuire. La vizionare te ajutăm să alegi exact.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-banner__inner">
+        <div>
+          <h2>Rezervă-ți boxa în câteva minute</h2>
+          <p>Alegi dimensiunea, confirmi rezervarea și poți depozita din aceeași zi.</p>
+        </div>
+        <a href="contact.html#oferta" class="btn btn--light">Închiriază spațiu</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="index.html" class="logo logo--light">
+          <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5Z"/><path d="M7 21v-8h10v8M7 16h10"/></svg></span>
+          <span class="logo__text">Depozit<strong>Raul</strong></span>
+        </a>
+        <p>Boxe de depozitare sigure în [Oraș], cu acces 24/7.</p>
+      </div>
+      <div>
+        <h4>Servicii</h4>
+        <a href="spatii-de-depozitare.html">Spații de depozitare</a>
+        <a href="depozitare-firme.html">Depozitare pentru firme</a>
+        <a href="depozitare-mobila.html">Depozitare mobilă</a>
+        <a href="depozitare-studenti.html">Depozitare pentru studenți</a>
+        <a href="transport-si-manipulare-marfa.html">Transport și manipulare</a>
+        <a href="calculator-spatiu-depozitare.html">Calculator spațiu</a>
+      </div>
+      <div>
+        <h4>Informații</h4>
+        <a href="despre-noi.html">Despre noi</a>
+        <a href="preturi.html">Prețuri</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+407XXXXXXXX">+40 7XX XXX XXX</a>
+        <a href="mailto:contact@exemplu.ro">contact@exemplu.ro</a>
+        <span>[Strada, nr., Oraș]</span>
+        <span>Program: non-stop</span>
+        <div class="footer__social"><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">TikTok</a></div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> Depozit Raul. Toate drepturile rezervate.</span>
+      <span><a href="#">Termeni și condiții</a> · <a href="#">Confidențialitate</a> · <a href="#">Cookies</a></span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/407XXXXXXXX" class="whatsapp" aria-label="Scrie-ne pe WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg>
+    <span>Scrie-ne pe WhatsApp</span>
+  </a>
+  <script src="script.js"></script>
+</body>
+</html>
