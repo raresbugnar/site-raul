@@ -63,7 +63,11 @@ if (form) {
 // ===== Calculator spațiu depozitare =====
 const calcItems = document.getElementById('calcItems');
 if (calcItems) {
-  const BOXE = [4, 5, 6, 8, 15];
+  const BOXE = [
+    { mp: 4.5, label: '4,5 mp', slug: 'boxa-4-5-mp' },
+    { mp: 7, label: '7 mp', slug: 'boxa-7-mp' },
+    { mp: 14, label: '14 mp (container întreg)', slug: 'boxa-14-mp' },
+  ];
   const SPATIU_EXTRA = 1.3; // +30% pentru acces și stivuire
   const totalEl = document.getElementById('calcTotal');
   const boxEl = document.getElementById('calcBox');
@@ -87,14 +91,14 @@ if (calcItems) {
       linkEl.hidden = true;
       return;
     }
-    const box = BOXE.find((b) => b >= total);
+    const box = BOXE.find((b) => b.mp >= total);
     if (box) {
-      boxEl.textContent = `Boxa de ${box} mp`;
-      linkEl.href = `boxa-${box}-mp.html`;
-      linkEl.textContent = `Vezi boxa de ${box} mp`;
+      boxEl.textContent = `Boxa de ${box.label}`;
+      linkEl.href = `${box.slug}.html`;
+      linkEl.textContent = `Vezi boxa de ${box.label}`;
     } else {
-      const n = Math.ceil(total / 15);
-      boxEl.textContent = `${n} boxe de 15 mp sau o combinație`;
+      const n = Math.ceil(total / 14);
+      boxEl.textContent = `${n} containere întregi sau o combinație`;
       linkEl.href = 'contact.html#oferta';
       linkEl.textContent = 'Cere o ofertă personalizată';
     }
