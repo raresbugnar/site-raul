@@ -83,7 +83,7 @@ if (calcItems) {
       item.classList.toggle('is-active', n > 0);
       total += n * parseFloat(item.dataset.mp);
     });
-    total *= SPATIU_EXTRA;
+    total = Math.ceil(total * SPATIU_EXTRA * 10) / 10;
     totalEl.textContent = total.toFixed(1).replace('.', ',');
 
     if (total === 0) {
